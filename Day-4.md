@@ -7,3 +7,5 @@ Later, we connected the LED with the servo and combined all the circuit connecti
 
 ![WhatsApp Image 2026-03-12 at 5 31 05 PM](https://github.com/user-attachments/assets/e7ac370c-52ff-4490-96fa-8ce15b64218b)
 ()
+
+![WhatsApp Image 2026-03-12 at 6 08 35 PM](https://github.com/user-attachments/assets/3b962198-173c-4245-a674-f280320e4ee2)
